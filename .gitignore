@@ -1,0 +1,5 @@
+config.php
+!config.ex.php
+vendor/
+.DS_Store
+Thumbs.db
